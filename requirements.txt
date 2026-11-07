@@ -1,0 +1,27 @@
+# Direct/runtime dependencies; versions match the local project environment.
+# Transitive dependencies (including torch and transformers) are resolved by pip.
+
+# Dense retrieval, embeddings, and optional Poe-backed LLM reranking
+llama-index-core==0.14.22
+llama-index-embeddings-huggingface==0.7.0
+llama-index-llms-openai==0.7.9
+llama-index-llms-openai-like==0.7.2
+sentence-transformers==5.5.1
+
+# Excel/CSV loading and numerical operations
+pandas==3.0.3
+openpyxl==3.1.5
+numpy==2.4.6
+
+# Chinese tokenization, BM25, and standalone FAISS retrieval
+jieba==0.42.1
+rank-bm25==0.2.2
+faiss-cpu==1.14.2
+
+# Poe (OpenAI-compatible API) and direct Anthropic helpers
+openai==2.40.0
+anthropic==1.13.0
+
+# Plotting (both libraries are imported by make-diagram.py)
+matplotlib==3.10.9
+seaborn==0.13.2
